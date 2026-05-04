@@ -1,0 +1,17 @@
+# Production compose — lives on the VPS at /opt/pdf-merger/docker-compose.yml
+# The image is pulled from GHCR; nothing is built on the server.
+#
+# Required .env file alongside this file:
+#   GITHUB_OWNER=your-github-username
+
+services:
+  web:
+    image: ghcr.io/${GITHUB_OWNER}/pdf-merger:latest
+    restart: unless-stopped
+    ports:
+      - "80:5001"      # plain HTTP  — swap for 127.0.0.1:5001:5001 if using Nginx
+    environment:
+      - FLASK_ENV=production
+    # Limit memory so a rogue request can't OOM the host
+    mem_limit: 512m
+    mem_reservation: 128m

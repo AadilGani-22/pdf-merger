@@ -1,0 +1,22 @@
+{
+  "name": "PDF Merger",
+  "short_name": "PDFMerger",
+  "description": "Merge, split, and manage PDF files instantly — free, private, no sign-up.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d0e1a",
+  "theme_color": "#6c47ff",
+  "icons": [
+    {
+      "src": "/static/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+# E = pycodestyle errors, F = pyflakes, W = warnings
+select = ["E", "F", "W"]
+# E501 = line too long (we allow up to 100 via line-length above)
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+# Add pdf-merger/ to sys.path so `from app import app` works
+pythonpath = ["."]
+testpaths = ["tests"]
